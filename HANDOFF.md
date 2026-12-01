@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-01T17:04:26Z:** no pending research work. Probe anchor **2026-12-01T16:56:14Z** (moved at bounded preflight; offline re-check executed; anchor unchanged since). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-01T17:07:58Z:** no pending research work. Probe anchor **2026-12-01T16:56:14Z** (moved at bounded preflight; offline re-check executed; anchor unchanged since). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-01T17:04:26Z. Probe anchor: 2026-12-01T16:56:14Z (moved at bounded preflight; offline re-check executed). Next mandatory re-probe: after 2026-12-02T16:56:14Z.
+Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-01T17:07:58Z. Probe anchor: 2026-12-01T16:56:14Z (moved at bounded preflight; offline re-check executed). Next mandatory re-probe: after 2026-12-02T16:56:14Z.
 
 1. Default action is a **no-change activation**. Read this block first, then compute the probe-anchor age from 2026-12-01T16:56:14Z against the current UTC time.
 2. If the anchor is <24h old (i.e. before 2026-12-02T16:56:14Z): skip **every** network probe. Do the offline re-check only — confirm `data3/` absent in workspace root and parent, `dl.py`/`download.py` absent, the three `.log`/`.out` files (`cm_met.log`, `dl_allswap.out`, `dl_legacy.out`) still show `can't open file`, pandas absent (stdlib only), and no unrelated worktree changes (this root `HANDOFF.md` update may be the only diff) — then append exactly **one** short completed-task entry and refresh the status timestamp. Also re-verify the four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
