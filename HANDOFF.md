@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-04T09:13:52Z:** no pending research work. Probe anchor **2026-12-03T16:35:50Z** (unchanged; <24h old, no-change activation, no network probe). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-04T17:44:15Z:** no pending research work. Probe anchor **2026-12-04T17:44:15Z** (moved; ≥24h old at activation, bounded preflight run). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -39,15 +39,31 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-04T09:13:52Z. Probe anchor: 2026-12-03T16:35:50Z (unchanged; <24h old at last activation, no network probe). Next mandatory re-probe: after 2026-12-04T16:35:50Z.
+Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-04T17:44:15Z. Probe anchor: 2026-12-04T17:44:15Z (moved; bounded preflight run). Next mandatory re-probe: after 2026-12-05T17:44:15Z.
 
-1. Default action is a **no-change activation**. Read this block first, then compute the probe-anchor age from 2026-12-03T16:35:50Z against the current UTC time.
-2. If the anchor is <24h old (i.e. before 2026-12-04T16:35:50Z): skip **every** network probe. Do the offline re-check only — confirm `data3/` absent in workspace root and parent, `dl.py`/`download.py` absent, the three `.log`/`.out` files (`cm_met.log`, `dl_allswap.out`, `dl_legacy.out`) still show `can't open file`, pandas absent (stdlib only), and no unrelated worktree changes (this root `HANDOFF.md` update may be the only diff) — then append exactly **one** short completed-task entry and refresh the status timestamp. Also re-verify the four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
-3. If the anchor is ≥24h old (at or after 2026-12-04T16:35:50Z): run exactly **one** bounded preflight of the nine-probe corrected set (UM daily kline zip, spot daily kline zip, UM monthly `fundingRate` zip, S3 ListObjectsV2, OKX candles, Coinbase candles, Kraken OHLC, Bitstamp OHLC, CoinGecko markets) — status codes and payload sizes only, no dataset download — record the result once, and move the anchor to the probe time.
+1. Default action is a **no-change activation**. Read this block first, then compute the probe-anchor age from 2026-12-04T17:44:15Z against the current UTC time.
+2. If the anchor is <24h old (i.e. before 2026-12-05T17:44:15Z): skip **every** network probe. Do the offline re-check only — confirm `data3/` absent in workspace root and parent, `dl.py`/`download.py` absent, the three `.log`/`.out` files (`cm_met.log`, `dl_allswap.out`, `dl_legacy.out`) still show `can't open file`, pandas absent (stdlib only), and no unrelated worktree changes (this root `HANDOFF.md` update may be the only diff) — then append exactly **one** short completed-task entry and refresh the status timestamp. Also re-verify the four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
+3. If the anchor is ≥24h old (at or after 2026-12-05T17:44:15Z): run exactly **one** bounded preflight of the nine-probe corrected set (UM daily kline zip, spot daily kline zip, UM monthly `fundingRate` zip, S3 ListObjectsV2, OKX candles, Coinbase candles, Kraken OHLC, Bitstamp OHLC, CoinGecko markets) — status codes and payload sizes only, no dataset download — record the result once, and move the anchor to the probe time.
 4. Do not re-run the eight-symbol OI-clearing panel; do not recompute counts already on the record; do not touch the per-event arm beyond its 281-day bound; do not reopen the CRYPTO-EDGE-003 funding panel; do not add a hypothesis; do not move a score.
 5. If the user supplies new scope (a new symbol set, a new data source, or permission to compute returns/forward relationships), that supersedes this default and is the only thing that justifies a new research cycle, a cycle-number increment, and edits to the five research artefacts.
 6. Append to the log; never rewrite or reorder historical entries. Only root `HANDOFF.md` is writable — leave the four archival copies (`HANDOFF-2.md`, `HANDOFF-3.md`, `research/HANDOFF.md`, `research_state/HANDOFF.md`) untouched.
 7. `research_state/HANDOFF.md` is being appended by a separate parallel lineage (md5 `35f786b9a69e1e999accd5cbe8f545e6` at this cycle). Do not merge, edit, or treat its cycle counter as this lineage's; this programme's research cycle is **922**.
+
+## Completed Task (bounded preflight, 2026-12-04T17:44:15Z)
+
+Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; anchor ≥24h old) was re-read and executed as specified. Probe anchor 2026-12-03T16:35:50Z measured ~25h08m old at activation time (2026-12-04T17:44:15Z), outside the 24h window of the DELAY-ELIMINATION OVERRIDE, so a bounded preflight of the nine-probe corrected set was executed and the anchor was moved to 2026-12-04T17:44:15Z.
+
+Nine-probe results (2026-12-04T17:44:15Z):
+- Binance archive UM daily kline zip HTTP 200 (60,977 B); spot daily kline zip HTTP 200 (68,923 B); UM monthly fundingRate zip HTTP 200 (696 B) — `data.binance.vision` usable for concrete object keys (working data route for CRYPTO-EDGE-001).
+- S3 ListObjectsV2 HTTP 307 (redirect, 0 B) — carried forward as reachable-with-redirect.
+- OKX candles HTTP 200 (148 B); Coinbase candles HTTP 200 (21,491 B); Kraken OHLC HTTP 200 (62,330 B); CoinGecko markets HTTP 200 (777 B) — market-data endpoints reachable.
+- Bitstamp OHLC HTTP 200 (175 B) — reachable.
+- `api.binance.com` REST HTTP 451; `data-stream.binance.vision` 404; `stream.binance.com:9443` un-re-probed (carried forward). Coin Metrics: v2 deprecated banner only; v4 catalog/assets 404 (carried forward).
+- OKX funding/liquidation history no retrospective depth (≈33 days funding, ≈9 minutes liquidations) — closed question.
+
+Offline re-check, 2026-12-04T17:44:15Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` byte-identical; `research_state/HANDOFF.md` `35f786b9a69e1e999accd5cbe8f545e6` — **drift confirmed**, canonical block recorded `3ee84746c2a9ce7f679ea53362d2cb3a`); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-05T17:44:15Z.
 
 ## Completed Task (no-change activation, 2026-12-04T09:10:40Z)
 
