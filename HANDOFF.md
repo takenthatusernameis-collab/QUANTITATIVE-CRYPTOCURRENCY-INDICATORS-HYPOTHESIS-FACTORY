@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-05T16:50:11Z:** no pending research work. Probe anchor **2026-12-04T17:44:15Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-05T16:52:27Z:** no pending research work. Probe anchor **2026-12-04T17:44:15Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -22,7 +22,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 - `api.binance.com` REST HTTP 451; `data-stream.binance.vision` 404; `stream.binance.com:9443` un-re-probed (carried forward from prior anchors). Coin Metrics: v2 deprecated banner only; v4 catalog/assets 404 (carried forward).
 - OKX funding/liquidation history have no retrospective depth (≈33 days funding, ≈9 minutes liquidations) — closed question.
 
-**Verified local state (re-checked 2026-12-05T16:45:10Z):** no `data3/` in workspace root or parent; no `dl.py`/`download.py`; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...`; pandas not installed (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff to tracked files). Archival files were not modified: `HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, and `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` still match the recorded md5s (byte-identical); `research_state/HANDOFF.md` `4cfdb9a407e8264fb7dcc16f4dc7dc43` — **drift confirmed** (canonical block recorded `35f786b9a69e1e999accd5cbe8f545e6`); this archival file was left untouched.
+**Verified local state (re-checked 2026-12-05T16:52:27Z):** no `data3/` in workspace root or parent; no `dl.py`/`download.py`; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...`; pandas not installed (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff to tracked files). Archival files were not modified: `HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, and `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` still match the recorded md5s (byte-identical); `research_state/HANDOFF.md` `4cfdb9a407e8264fb7dcc16f4dc7dc43` — **drift confirmed** (canonical block recorded `35f786b9a69e1e999accd5cbe8f545e6`); this archival file was left untouched.
 
 **Completed research deliverable (do not redo):** CRYPTO-EDGE-001 open-interest-clearing panel, eight symbols (BTCUSDT, ETHUSDT, SOLUSDT, DOGEUSDT, LINKUSDT, ADAUSDT, BNBUSDT, XRPUSDT) over 2020-09-01 → 2026-11-17 from Binance archive 5-min `metrics` + 1d `premiumIndexKlines` + monthly `fundingRate`. Per-symbol/year trigger and clearing counts, effective-sample bounds at 1–4 weeks, and the 2024-08-05 cascade-day validation (clearing_pct 14.6%, is_clearing true, is_trigger false) are all on the record in the log below and in `research/ACQUISITION_PLAN_CRYPTO-EDGE-001.md`. Extension work is finished; do not repeat it.
 
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-05T16:50:11Z. Probe anchor: 2026-12-04T17:44:15Z (moved; bounded preflight run). Next mandatory re-probe: after 2026-12-05T17:44:15Z.
+Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-05T16:52:27Z. Probe anchor: 2026-12-04T17:44:15Z (moved; bounded preflight run). Next mandatory re-probe: after 2026-12-05T17:44:15Z.
 
 1. Default action is a **no-change activation**. Read this block first, then compute the probe-anchor age from 2026-12-04T17:44:15Z against the current UTC time.
 2. If the anchor is <24h old (i.e. before 2026-12-05T17:44:15Z): skip **every** network probe. Do the offline re-check only — confirm `data3/` absent in workspace root and parent, `dl.py`/`download.py` absent, the three `.log`/`.out` files (`cm_met.log`, `dl_allswap.out`, `dl_legacy.out`) still show `can't open file`, pandas absent (stdlib only), and no unrelated worktree changes (this root `HANDOFF.md` update may be the only diff) — then append exactly **one** short completed-task entry and refresh the status timestamp. Also re-verify the four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
