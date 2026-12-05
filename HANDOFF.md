@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-05T16:45:10Z:** no pending research work. Probe anchor **2026-12-04T17:44:15Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-05T16:50:11Z:** no pending research work. Probe anchor **2026-12-04T17:44:15Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-05T16:45:10Z. Probe anchor: 2026-12-04T17:44:15Z (moved; bounded preflight run). Next mandatory re-probe: after 2026-12-05T17:44:15Z.
+Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-05T16:50:11Z. Probe anchor: 2026-12-04T17:44:15Z (moved; bounded preflight run). Next mandatory re-probe: after 2026-12-05T17:44:15Z.
 
 1. Default action is a **no-change activation**. Read this block first, then compute the probe-anchor age from 2026-12-04T17:44:15Z against the current UTC time.
 2. If the anchor is <24h old (i.e. before 2026-12-05T17:44:15Z): skip **every** network probe. Do the offline re-check only — confirm `data3/` absent in workspace root and parent, `dl.py`/`download.py` absent, the three `.log`/`.out` files (`cm_met.log`, `dl_allswap.out`, `dl_legacy.out`) still show `can't open file`, pandas absent (stdlib only), and no unrelated worktree changes (this root `HANDOFF.md` update may be the only diff) — then append exactly **one** short completed-task entry and refresh the status timestamp. Also re-verify the four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
@@ -48,6 +48,12 @@ Task: no pending research work. This is an idle-programme handoff, last verified
 5. If the user supplies new scope (a new symbol set, a new data source, or permission to compute returns/forward relationships), that supersedes this default and is the only thing that justifies a new research cycle, a cycle-number increment, and edits to the five research artefacts.
 6. Append to the log; never rewrite or reorder historical entries. Only root `HANDOFF.md` is writable — leave the four archival copies (`HANDOFF-2.md`, `HANDOFF-3.md`, `research/HANDOFF.md`, `research_state/HANDOFF.md`) untouched.
 7. `research_state/HANDOFF.md` is being appended by a separate parallel lineage (md5 `35f786b9a69e1e999accd5cbe8f545e6` at this cycle). Do not merge, edit, or treat its cycle counter as this lineage's; this programme's research cycle is **922**.
+
+## Completed Task (no-change activation, 2026-12-05T16:50:11Z)
+
+Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation) was re-read and executed as specified. Probe anchor 2026-12-04T17:44:15Z measured ~23h06m old at activation time (2026-12-05T16:50:11Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check clean: `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still show `can't open file`; pandas absent (stdlib only); git working tree clean (only this root `HANDOFF.md` update). Archival md5s re-verified: `HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` match. `research_state/HANDOFF.md` drift recorded without touching that file: now `4cfdb9a407e8264fb7dcc16f4dc7dc43` (was `decd9483c00819ca0eedc003cc5833b4`).
 
 ## Completed Task (no-change activation, 2026-12-05T07:43:20Z)
 
