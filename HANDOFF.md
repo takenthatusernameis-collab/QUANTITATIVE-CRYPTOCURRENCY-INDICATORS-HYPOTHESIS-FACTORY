@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-06T12:36:11Z:** no pending research work. Probe anchor **2026-12-05T22:51:34Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-06T12:36:38Z:** no pending research work. Probe anchor **2026-12-05T22:51:34Z** (moved; bounded preflight run; anchor <24h old at this activation). Offline re-check clean. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -104,6 +104,14 @@ Offline re-check, 2026-12-06T12:34:05Z (no network): `data3/` absent in workspac
 
 No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-06T22:51:34Z.
 
+## Completed Task (no-change activation, 2026-12-06T12:36:38Z)
+
+Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation) was re-read and executed as specified. Probe anchor 2026-12-05T22:51:34Z measured ~13h45m old at activation time (2026-12-06T12:36:38Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-06T12:36:38Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` byte-identical; `research_state/HANDOFF.md` `523c392c2ac02a2e8dd39ae20829eaec` — **drift confirmed**, canonical block recorded `4cfdb9a407e8264fb7dcc16f4dc7dc43`); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-06T22:51:34Z.
+
 ## Completed Task (no-change activation, 2026-12-05T22:53:41Z)
 
 Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation) was re-read and executed as specified. Probe anchor 2026-12-05T22:51:34Z measured ~2m07s old at activation time (2026-12-05T22:53:41Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
@@ -146,7 +154,7 @@ No research-cycle number incremented (stays 922); no research artefact rewritten
 
 ## Initial Task Message (next)
 
-Task: no pending research work. Idle-programme handoff, last verified 2026-12-06T03:51:08Z. Probe anchor: 2026-12-05T22:51:34Z. Next mandatory re-probe: after 2026-12-06T22:51:34Z.
+Task: no pending research work. Idle-programme handoff, last verified 2026-12-06T12:36:38Z. Probe anchor: 2026-12-05T22:51:34Z. Next mandatory re-probe: after 2026-12-06T22:51:34Z.
 
 1. Default action is a **no-change activation**. Read the canonical block first, then compute the probe-anchor age from 2026-12-05T22:51:34Z against current UTC time.
 2. If anchor <24h old (before 2026-12-06T22:51:34Z): skip every network probe; offline re-check only; append one short completed-task entry and refresh status timestamp; re-verify four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
