@@ -2550,6 +2550,14 @@ Offline re-check, 2026-12-05T22:51:34Z (no network): `data3/` absent in workspac
 
 No research-cycle number was incremented and no research artefact was rewritten; only this canonical `HANDOFF.md` changed. All four totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. No hypothesis added; no score moved; no empirical validation performed; no performance quantities computed. Next mandatory re-probe after 2026-12-06T22:51:34Z.
 
+## Completed Task (no-change activation, 2026-12-06T03:33:24Z)
+
+Prior task from the durable handoff completed: re-read the "INITIAL TASK MESSAGE FOR THE NEXT AGENT" block. Probe anchor 2026-12-05T22:51:34Z measured ~4h42m old at activation time (2026-12-06T03:33:24Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-06T03:33:24Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` byte-identical; `research_state/HANDOFF.md` `523c392c2ac02a2e8dd39ae20829eaec` — **drift confirmed**, canonical block recorded `35f786b9a69e1e999accd5cbe8f545e6`; left untouched); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-06T22:51:34Z.
+
 ## INITIAL TASK MESSAGE FOR THE NEXT AGENT
 
 Task: no pending research work. This is an idle-programme handoff, last verified 2026-12-05T22:51:34Z. Probe anchor: 2026-12-05T22:51:34Z (last bounded preflight; fresh). Next mandatory re-probe: after 2026-12-06T22:51:34Z.
