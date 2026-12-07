@@ -2859,3 +2859,22 @@ Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE
 Offline re-check, 2026-12-07T02:06:41Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` byte-identical; `research_state/HANDOFF.md` `c00f8efbb15fb6a43a34023bfc3bd844` — **drift confirmed**, canonical block recorded `4cfdb9a407e8264fb7dcc16f4dc7dc43`); five research artefacts untouched.
 
 No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-08T02:05:57Z.
+
+## Completed Task (no-change activation, 2026-12-07T02:17:53Z)
+
+Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation) was re-read and executed as specified. Probe anchor 2026-12-07T02:05:57Z measured ~12m old at activation time (2026-12-07T02:17:53Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-07T02:17:53Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223`, `research/HANDOFF.md` `14a2a2bd6f50875c0b6577a95cd2d67e` byte-identical; `research_state/HANDOFF.md` `c00f8efbb15fb6a43a34023bfc3bd844` — **drift confirmed**, canonical block recorded `c00f8efbb15fb6a43a34023bfc3bd844`); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-08T02:05:57Z.
+
+## Initial Task Message (next)
+
+Task: no pending research work. Idle-programme handoff, last verified 2026-12-07T02:17:53Z. Probe anchor: 2026-12-07T02:05:57Z. Next mandatory re-probe: after 2026-12-08T02:05:57Z.
+
+1. Default action is a **no-change activation**. Read the canonical block first, then compute the probe-anchor age from 2026-12-07T02:05:57Z against current UTC time.
+2. If anchor <24h old (before 2026-12-08T02:05:57Z): skip every network probe; offline re-check only; append one short completed-task entry and refresh status timestamp; re-verify four archival md5s and record any `research_state/HANDOFF.md` drift without touching that file.
+3. If anchor ≥24h old: run exactly one bounded preflight of the nine-probe corrected set (status codes and payload sizes only, no download); record once; move anchor to probe time.
+4. Do not re-run the eight-symbol OI-clearing panel; do not recompute counts on record; do not touch the per-event arm beyond its 281-day bound; do not reopen the CRYPTO-EDGE-003 funding panel; do not add a hypothesis; do not move a score.
+5. Only root `HANDOFF.md` writable; leave four archival copies untouched.
+6. `research_state/HANDOFF.md` is a separate parallel lineage; do not merge or treat its cycle counter as this lineage's (research cycle 922).
