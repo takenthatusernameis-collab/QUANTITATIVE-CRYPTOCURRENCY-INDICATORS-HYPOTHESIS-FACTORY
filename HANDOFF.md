@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-10T13:42:48Z:** no-change activation (anchor <24h old, probes skipped). Probe anchor **2026-12-09T21:54:50Z** (unchanged); no network probe repeated. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-10T13:48:13Z:** no-change activation (anchor <24h old, probes skipped). Probe anchor **2026-12-09T21:54:50Z** (unchanged); no network probe repeated. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. Idle-programme handoff, last verified 2026-12-10T13:42:48Z. Probe anchor remains 2026-12-09T21:54:50Z. Next mandatory re-probe: after 2026-12-10T21:54:50Z.
+Task: no pending research work. Idle-programme handoff, last verified 2026-12-10T13:48:13Z. Probe anchor remains 2026-12-09T21:54:50Z. Next mandatory re-probe: after 2026-12-10T21:54:50Z.
 
 1. A working data route for CRYPTO-EDGE-001 is now confirmed: Binance archive spot daily kline zip returns HTTP 200 with payload (concrete object-key discovery enabled for the eight-symbol panel over 2020-09-01 → 2026-11-17). Binance archive UM daily kline zip and UM monthly fundingRate zip also return HTTP 200. Coinbase candles and CoinGecko markets are also reachable (HTTP 200). Bitstamp OHLC returns HTTP 405; Kraken OHLC returns HTTP 404.
 2. Priorities carried forward unchanged: (1) CRYPTO-EDGE-001 trigger counts with coverage and cross-section marker decision; (2) CRYPTO-EDGE-003 declared window / extension priced option; (3) CRYPTO-EDGE-004 free market-cap route and base-effect-first sequence; (4) audit/claim-side follow-ups; (5) zero new hypothesis unless substantive value.
@@ -49,6 +49,14 @@ Task: no pending research work. Idle-programme handoff, last verified 2026-12-10
 6. `research_state/HANDOFF.md` is a separate parallel lineage (md5 `176eb9fb06449926050df53a047bb488` at this cycle); do not merge, edit, or treat its cycle counter as this lineage's (research cycle 922).
 7. Default action if no new scope: no-change activation per DELAY-ELIMINATION OVERRIDE. Read canonical block, compute probe-anchor age from 2026-12-09T21:54:50Z against current UTC time. If anchor <24h old (before 2026-12-10T21:54:50Z): skip all network probes; offline re-check only; append one short completed-task entry; refresh status timestamp; re-verify four archival md5s; record any `research_state/HANDOFF.md` drift without touching that file. If anchor ≥24h old: run exactly one bounded preflight of the nine-probe corrected set (status codes and payload sizes only, no download); record once; move anchor to probe time.
 8. Do not re-run the eight-symbol OI-clearing panel; do not recompute counts on record; do not touch the per-event arm beyond its 281-day bound.
+
+## Completed Task (no-change activation, 2026-12-10T13:48:13Z)
+
+Prior task from the durable handoff completed: the block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation) was re-read and executed as specified. Probe anchor 2026-12-09T21:54:50Z measured ~15h53m old at activation time (2026-12-10T13:48:13Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-10T13:48:13Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` present and still recording `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223` byte-identical; `research/HANDOFF.md` `c6b7fe9657e23248780c8ad5cf1d5988` — **drift**, canonical block recorded `14a2a2bd6f50875c0b6577a95cd2d67e`; `research_state/HANDOFF.md` `176eb9fb06449926050df53a047bb488` — **drift**, canonical block recorded `c00f8efbb15fb6a43a34023bfc3bd844`; both archival files left untouched); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-10T21:54:50Z.
 
 ## Completed Task (no-change activation, 2026-12-10T13:42:48Z)
 
