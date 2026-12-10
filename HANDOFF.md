@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-10T15:25:01Z:** no-change activation (anchor <24h old, probes skipped). Probe anchor **2026-12-09T21:54:50Z** (unchanged); no network probe repeated. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
+**Status as of 2026-12-10T15:29:30Z:** no-change activation (anchor <24h old, probes skipped). Probe anchor **2026-12-09T21:54:50Z** (unchanged); no network probe repeated. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):**
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -22,7 +22,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 - `api.binance.com` REST HTTP 451 (0 B); `data-stream.binance.vision` 404 (0 B); `stream.binance.com:9443` un-re-probed (carried forward from prior anchors). Coin Metrics: v4 catalog/assets HTTP 401 (0 B).
 - OKX funding/liquidation history have no retrospective depth (≈33 days funding, ≈9 minutes liquidations) — closed question.
 
-**Verified local state (re-checked 2026-12-10T15:21:05Z):** no `data3/` in workspace root or parent; no `dl.py`/`download.py`; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...`; pandas not installed (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff to tracked files). Archival files were not modified: `HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223` byte-identical; `research/HANDOFF.md` `c6b7fe9657e23248780c8ad5cf1d5988` — **drift** (canonical block recorded `14a2a2bd6f50875c0b6577a95cd2d67e`); `research_state/HANDOFF.md` `dcea89315e9912c22172765451da7a30` — **drift** (canonical block recorded `c00f8efbb15fb6a43a34023bfc3bd844`); both archival files left untouched.
+**Verified local state (re-checked 2026-12-10T15:29:30Z):** no `data3/` in workspace root or parent; no `dl.py`/`download.py`; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...`; pandas not installed (stdlib only); `git status --short` clean (this `HANDOFF.md` update is the only diff to tracked files). Archival files were not modified: `HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223` byte-identical; `research/HANDOFF.md` `c6b7fe9657e23248780c8ad5cf1d5988` — **drift** (canonical block recorded `14a2a2bd6f50875c0b6577a95cd2d67e`); `research_state/HANDOFF.md` `dcea89315e9912c22172765451da7a30` — **drift** (canonical block recorded `c00f8efbb15fb6a43a34023bfc3bd844`); both archival files left untouched.
 
 **Completed research deliverable (do not redo):** CRYPTO-EDGE-001 open-interest-clearing panel, eight symbols (BTCUSDT, ETHUSDT, SOLUSDT, DOGEUSDT, LINKUSDT, ADAUSDT, BNBUSDT, XRPUSDT) over 2020-09-01 → 2026-11-17 from Binance archive 5-min `metrics` + 1d `premiumIndexKlines` + monthly `fundingRate`. Per-symbol/year trigger and clearing counts, effective-sample bounds at 1–4 weeks, and the 2024-08-05 cascade-day validation (clearing_pct 14.6%, is_clearing true, is_trigger false) are all on the record in the log below and in `research/ACQUISITION_PLAN_CRYPTO-EDGE-001.md`. Extension work is finished; do not repeat it.
 
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. Idle-programme handoff, last verified 2026-12-10T15:25:01Z. Probe anchor remains 2026-12-09T21:54:50Z. Next mandatory re-probe: after 2026-12-10T21:54:50Z.
+Task: no pending research work. Idle-programme handoff, last verified 2026-12-10T15:29:30Z. Probe anchor remains 2026-12-09T21:54:50Z. Next mandatory re-probe: after 2026-12-10T21:54:50Z.
 
 1. A working data route for CRYPTO-EDGE-001 is now confirmed: Binance archive spot daily kline zip returns HTTP 200 with payload (concrete object-key discovery enabled for the eight-symbol panel over 2020-09-01 → 2026-11-17). Binance archive UM daily kline zip and UM monthly fundingRate zip also return HTTP 200. Coinbase candles and CoinGecko markets are also reachable (HTTP 200). Bitstamp OHLC returns HTTP 405; Kraken OHLC returns HTTP 404.
 2. Priorities carried forward unchanged: (1) CRYPTO-EDGE-001 trigger counts with coverage and cross-section marker decision; (2) CRYPTO-EDGE-003 declared window / extension priced option; (3) CRYPTO-EDGE-004 free market-cap route and base-effect-first sequence; (4) audit/claim-side follow-ups; (5) zero new hypothesis unless substantive value.
@@ -902,3 +902,7 @@ No research-cycle number incremented (stays 922); no research artefact rewritten
 ## Completed Task (no-change activation, 2026-12-10T15:25:01Z)
 
 No-change activation: probe anchor 2026-12-09T21:54:50Z is <24h old (now 2026-12-10T15:25:01Z), so all network probes skipped. Offline re-check only. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved. Archival md5s re-verified: HANDOFF-2.md 56986ec13a30f022ae39d7ecd62467a2, HANDOFF-3.md bbf75157aee720f0b101046f6f694223, research/HANDOFF.md c6b7fe9657e23248780c8ad5cf1d5988 (**drift** vs canonical recorded 14a2a2bd6f50875c0b6577a95cd2d67e; left untouched), research_state/HANDOFF.md dcea89315e9912c22172765451da7a30 (**drift** vs canonical recorded c00f8efbb15fb6a43a34023bfc3bd844; left untouched). git status clean aside from this root HANDOFF.md update.
+
+## Completed Task (no-change activation, 2026-12-10T15:29:30Z)
+
+No-change activation: probe anchor 2026-12-09T21:54:50Z is <24h old (now 2026-12-10T15:29:30Z), so all network probes skipped. Offline re-check only. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved. Archival md5s re-verified: HANDOFF-2.md 56986ec13a30f022ae39d7ecd62467a2, HANDOFF-3.md bbf75157aee720f0b101046f6f694223, research/HANDOFF.md c6b7fe9657e23248780c8ad5cf1d5988 (**drift** vs canonical recorded 14a2a2bd6f50875c0b6577a95cd2d67e; left untouched), research_state/HANDOFF.md dcea89315e9912c22172765451da7a30 (**drift** vs canonical recorded c00f8efbb15fb6a43a34023bfc3bd844; left untouched). git status clean aside from this root HANDOFF.md update.
