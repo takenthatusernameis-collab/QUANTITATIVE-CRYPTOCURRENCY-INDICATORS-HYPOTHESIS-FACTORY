@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-18T22:38:08Z: no-change activation per DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-18T13:48:25Z ≈8h50m old at verification, <24h; no network probes run, anchor not moved). Next mandatory re-probe after 2026-12-19T13:48:25Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
+**Status as of 2026-12-18T22:44:05Z: no-change activation per DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-18T13:48:25Z ≈8h55m old at verification, <24h; no network probes run, anchor not moved). Next mandatory re-probe after 2026-12-19T13:48:25Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -39,7 +39,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Task: no pending research work. Idle-programme handoff, last verified 2026-12-18T22:38:08Z. Probe anchor remains at 2026-12-18T13:48:25Z (preflight of the nine-probe corrected set run at that time; anchor was ≈8h50m old at this verification, <24h). Next mandatory re-probe: after 2026-12-19T13:48:25Z.
+Task: no pending research work. Idle-programme handoff, last verified 2026-12-18T22:44:05Z. Probe anchor remains at 2026-12-18T13:48:25Z (preflight of the nine-probe corrected set run at that time; anchor was ≈8h55m old at this verification, <24h). Next mandatory re-probe: after 2026-12-19T13:48:25Z.
 
 1. Nine-probe bounded preflight last completed at 2026-12-18T13:48:25Z (anchor moved to this time). Working data route for CRYPTO-EDGE-001 reconfirmed: Binance archive spot daily kline zip returns HTTP 200 (240 B — exact size match to the prior anchor; concrete object-key discovery enabled for the eight-symbol panel over 2020-09-01 → 2026-11-17). Binance archive UM monthly fundingRate zip also exact-matches at 696 B; UM daily kline zip HTTP 200 (353 B — exact match for the concrete 1d key recorded in the anchor block). S3 ListObjectsV2 HTTP 200 (689 B — exact match) via the direct regional host. Kraken OHLC HTTP 200 (62323 B; prior 62322 B, +1 B); Coin Metrics v4 catalog/assets HTTP 200 (6624471 B; prior 6673301 B, −48830 B); OKX candles HTTP 200 (1239 B; prior 1240 B, −1 B), Coinbase candles HTTP 200 (617 B; exact match), CoinGecko markets HTTP 200 (8048 B; prior 7882 B, +166 B), Bitstamp OHLC HTTP 200 (1397 B; exact match). `api.binance.com` REST remains HTTP 451 (224 B, exact match); `data-stream.binance.vision` remains HTTP 404 (20 B, exact match).
 2. Priorities carried forward unchanged: (1) CRYPTO-EDGE-001 trigger counts with coverage and cross-section marker decision; (2) CRYPTO-EDGE-003 declared window / extension priced option; (3) CRYPTO-EDGE-004 free market-cap route and base-effect-first sequence; (4) audit/claim-side follow-ups; (5) zero new hypothesis unless substantive value.
