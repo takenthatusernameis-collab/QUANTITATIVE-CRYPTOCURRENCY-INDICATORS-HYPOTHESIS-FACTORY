@@ -4,7 +4,7 @@
 
 **Research programme:** QUANTITATIVE CRYPTO INDICATORS HYPOTHESIS FACTORY. Research only — no strategy implementation, no empirical validation, no performance quantities.
 
-**Status as of 2026-12-20T18:09:20Z: no-change activation per DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-20T17:44:23Z ≈25m old at verification, <24h; no network probe run, anchor not moved). Next mandatory re-probe after 2026-12-21T17:44:23Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
+**Status as of 2026-12-20T18:12:12Z: no-change activation per DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-20T17:44:23Z ≈28m old at verification, <24h; no network probe run, anchor not moved). Next mandatory re-probe after 2026-12-21T17:44:23Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
