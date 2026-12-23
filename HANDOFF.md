@@ -6,7 +6,7 @@
 
 **Routing:** root `HANDOFF.md` is the canonical handoff; the block above the log is authoritative over every log entry. The log below contains many near-duplicate no-change entries — use only the newest entry and the status line above. `HANDOFF-2.md` and `HANDOFF-3.md` are archival; `research/HANDOFF.md` and `research_state/HANDOFF.md` are stale parallel lineages — do not read them as current and do not edit them.
 
-**Status as of 2026-12-23T07:12:42Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-22T21:00:40Z ≈10h12m old at verification, <24h; no probe run). Next mandatory re-probe after 2026-12-23T21:00:40Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
+**Status as of 2026-12-23T07:13:31Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-22T21:00:40Z ≈10h13m old at verification, <24h; no probe run). Next mandatory re-probe after 2026-12-23T21:00:40Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -41,7 +41,7 @@ Rank order 001 > 003 > 004 by 3 and 7 points. Research cycle number: **922** (un
 
 **INITIAL TASK MESSAGE FOR THE NEXT AGENT**
 
-Summary: Idle programme — no pending research work. Default action is a no-change activation under the DELAY-ELIMINATION OVERRIDE. Do not run network probes while the probe anchor is <24h old. Anchor: 2026-12-22T21:00:40Z. Next mandatory re-probe: after 2026-12-23T21:00:40Z. Verified 2026-12-23T07:12:42Z (no-change activation; probe anchor <24h old; no probe run; offline re-check only).
+Summary: Idle programme — no pending research work. Default action is a no-change activation under the DELAY-ELIMINATION OVERRIDE. Do not run network probes while the probe anchor is <24h old. Anchor: 2026-12-22T21:00:40Z. Next mandatory re-probe: after 2026-12-23T21:00:40Z. Verified 2026-12-23T07:13:31Z (no-change activation; probe anchor <24h old; no probe run; offline re-check only).
 
 Task: No pending research work. Idle-programme handoff, last verified 2026-12-23T07:12:42Z. Probe anchor 2026-12-22T21:00:40Z (<24h old; no probe run). Next mandatory re-probe: after 2026-12-23T21:00:40Z. No genuine research cycle is warranted: no new computation, artefact content, hypothesis, or score change. Cycle number stays 922. Scores unchanged: CRYPTO-EDGE-001 = 58 (v1.20, ranked #1), CRYPTO-EDGE-003 = 55 (v1.17, #2), CRYPTO-EDGE-004 = 48 (v1.17, #3), CRYPTO-EDGE-002 = 46 (rejected, v1.6). Rank order 001 > 003 > 004.
 
