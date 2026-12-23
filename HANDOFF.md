@@ -6,7 +6,7 @@
 
 **Routing:** root `HANDOFF.md` is the canonical handoff; the block above the log is authoritative over every log entry. The log below contains many near-duplicate no-change entries — use only the newest entry and the status line above. `HANDOFF-2.md` and `HANDOFF-3.md` are archival; `research/HANDOFF.md` and `research_state/HANDOFF.md` are stale parallel lineages — do not read them as current and do not edit them.
 
-**Status as of 2026-12-23T07:13:31Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-22T21:00:40Z ≈10h13m old at verification, <24h; no probe run). Next mandatory re-probe after 2026-12-23T21:00:40Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
+**Status as of 2026-12-23T14:26:49Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-22T21:00:40Z ≈17h26m old at verification, <24h; no probe run). Next mandatory re-probe after 2026-12-23T21:00:40Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):
 | ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
@@ -55,6 +55,14 @@ Task: No pending research work. Idle-programme handoff, last verified 2026-12-23
 8. Working data route reconfirmed at the anchor: Binance archive spot daily kline zip HTTP 200 (240 B — exact match); UM daily kline zip HTTP 200 (353 B — exact match); UM monthly fundingRate zip HTTP 200 (696 B — exact match); S3 ListObjectsV2 HTTP 200 (689 B — exact match) via the direct regional host. OKX candles HTTP 200 (1238 B; prior anchor 1237 B, +1 B); Coinbase candles HTTP 200 (617 B; prior anchor 617 B — exact match); Kraken OHLC HTTP 200 (62330 B; prior anchor 62329 B, +1 B); CoinGecko markets HTTP 200 (7904 B, `vs_currency=usd&per_page=10&page=1`; prior 8033 B, −129 B); Bitstamp OHLC HTTP 200 (1397 B; prior anchor 1396 B, +1 B). `api.binance.com` REST remains HTTP 451 (224 B, exact match); `data-stream.binance.vision` remains HTTP 404 (20 B, exact match). Coin Metrics v4 catalog/assets HTTP 200 (6547235 B; prior anchor 6545927 B, +1308 B).
 
 Done when: one `Completed Task` entry is appended with this verification timestamp, the status line and this message carry the same timestamp, the anchor is 2026-12-22T21:00:40Z, and the four archival md5s are unchanged.
+
+## Completed Task (no-change activation, 2026-12-23T14:26:49Z)
+
+Prior task from the durable handoff completed: the canonical block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (no pending research work; default no-change activation under the DELAY-ELIMINATION OVERRIDE, last verified 2026-12-23T07:13:31Z) was re-read and re-executed as specified. Probe anchor 2026-12-22T21:00:40Z measured ≈17h26m old at verification time (2026-12-23T14:26:49Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-23T14:26:49Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...`; pandas absent (stdlib only); `git status --short` clean apart from this `HANDOFF.md` update (no untracked `scripts/__pycache__/` or `tests/__pycache__/` present). Archival handoff copies verified by md5 (`HANDOFF-2.md` `56986ec13a30f022ae39d7ecd62467a2`, `HANDOFF-3.md` `bbf75157aee720f0b101046f6f694223` byte-identical; `research/HANDOFF.md` `5434766cdbe3b78d403288f5347f980c` — **drift**, canonical block recorded `14a2a2bd6f50875c0b6577a95cd2d67e`; `research_state/HANDOFF.md` `ee91dd0e9004d5ab38e0da973c87ba95` — **drift**, canonical block recorded `d1e0cabb6e41b8f25c34798939bb903b`; separate parallel lineage, left untouched); five research artefacts untouched.
+
+No research-cycle number incremented (stays 922; a no-change activation is not a genuine research cycle); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-23T21:00:40Z.
 
 ## Completed Task (no-change activation, 2026-12-23T07:12:42Z)
 
