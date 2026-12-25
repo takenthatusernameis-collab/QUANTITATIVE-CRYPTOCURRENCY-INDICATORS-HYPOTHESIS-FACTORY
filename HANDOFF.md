@@ -6,7 +6,7 @@
 
 **Routing:** root `HANDOFF.md` is the canonical handoff; the block above the log is authoritative over every log entry. The log below contains many near-duplicate no-change entries — use only the newest entry and the status line above. `HANDOFF-2.md` and `HANDOFF-3.md` are archival; `research/HANDOFF.md` and `research_state/HANDOFF.md` are stale parallel lineages — do not read them as current and do not edit them.
 
-**Status as of 2026-12-25T22:19:27Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-25T03:23:26Z measured ≈18h56m old at verification, <24h, so no network probes were repeated; offline re-check only; anchor not moved; four archival md5s re-verified). Next mandatory re-probe after 2026-12-26T03:23:26Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):| ID | Score | Version | Status |
+**Status as of 2026-12-25T22:22:16Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-25T03:23:26Z measured ≈18h56m old at verification, <24h, so no network probes were repeated; offline re-check only; anchor not moved; four archival md5s re-verified). Next mandatory re-probe after 2026-12-26T03:23:26Z. Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**Scores (unchanged, re-derived):| ID | Score | Version | Status |
 |---|---|---|---|
 | CRYPTO-EDGE-001 | 58 | v1.20 | active, ranked #1 |
 | CRYPTO-EDGE-002 | 46 | v1.6 | rejected |
