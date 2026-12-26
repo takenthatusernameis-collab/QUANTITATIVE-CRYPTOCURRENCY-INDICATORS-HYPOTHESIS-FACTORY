@@ -6,7 +6,7 @@
 
 **Routing:** root `HANDOFF.md` is the canonical handoff; the block above the log is authoritative over every log entry. The log below contains many near-duplicate no-change entries — use only the newest entry and the status line above. `HANDOFF-2.md` and `HANDOFF-3.md` are archival; `research/HANDOFF.md` and `research_state/HANDOFF.md` are stale parallel lineages — do not read them as current and do not edit them.
 
-**Status as of 2026-12-26T19:44:12Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-26T08:32:00Z measured ≈11h12m old at verification, <24h, so no network probe run; anchor not moved; offline re-check only; four archival md5s re-verified; research_state/HANDOFF.md parallel-lineage append at 4c432bb26b6bd7636fea4d358b2fdc29 recorded without edit). Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**
+**Status as of 2026-12-26T19:45:40Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-26T08:32:00Z measured ≈11h13m old at verification, <24h, so no network probe run; anchor not moved; offline re-check only; four archival md5s re-verified; research_state/HANDOFF.md parallel-lineage append at 4c432bb26b6bd7636fea4d358b2fdc29 recorded without edit). Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**
 
 **Scores (unchanged, re-derived):**
 
