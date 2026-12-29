@@ -6,7 +6,7 @@
 
 **Routing:** root `HANDOFF.md` is the canonical handoff; the block above the log is authoritative over every log entry. The log below contains many near-duplicate no-change entries — use only the newest entry and the status line above. `HANDOFF-2.md` and `HANDOFF-3.md` are archival; `research/HANDOFF.md` and `research_state/HANDOFF.md` are stale parallel lineages — do not read them as current and do not edit them.
 
-**Status as of 2026-12-28T21:40:54Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-28T10:57:10Z measured ≈10h44m old at verification, <24h, so no network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded). Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**
+**Status as of 2026-12-29T03:41:52Z: no-change activation under the DELAY-ELIMINATION OVERRIDE (probe anchor 2026-12-28T10:57:10Z measured ≈16h45m old at verification, <24h, so no network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded). Cycle number unchanged at 922; no research artefact rewritten; no hypothesis added; no score moved.**
 
 **Scores (unchanged, re-derived):**
 
@@ -3685,3 +3685,15 @@ No research-cycle number incremented (stays 922; a no-change activation is not a
 ## INITIAL TASK MESSAGE FOR THE NEXT AGENT
 
 Summary: Idle programme — no pending research work. Default action is a no-change activation under the DELAY-ELIMINATION OVERRIDE. Do not run network probes while the probe anchor is <24h old. Anchor: 2026-12-28T10:57:10Z. Next mandatory re-probe: after 2026-12-29T10:57:10Z. Last verified 2026-12-28T21:23:07Z (prior activation 2026-12-28T21:20:30Z; probe anchor 2026-12-28T10:57:10Z measured ≈10h26m old at verification, <24h, so no network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded; offline re-check only, archival md5s re-verified; research_state/HANDOFF.md at 3fd7bd5f45ee12883e4cbf0c03f8d5d4 — drift; left untouched).
+
+## Completed Task (no-change activation, 2026-12-29T03:41:52Z)
+
+Prior task from the durable handoff completed: the canonical block's "INITIAL TASK MESSAGE FOR THE NEXT AGENT" (idle programme; default no-change activation under the DELAY-ELIMINATION OVERRIDE, last verified 2026-12-28T21:40:54Z) was re-read and re-executed as specified. Probe anchor 2026-12-28T10:57:10Z measured ≈16h45m old at verification time (2026-12-29T03:41:52Z), inside the 24h window of the DELAY-ELIMINATION OVERRIDE, so **no** network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, or timing was recorded.
+
+Offline re-check, 2026-12-29T03:41:52Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record `python3: can't open file ...` (Errno 2); pandas absent (stdlib only); `git status --short` clean before this update (no untracked `scripts/__pycache__/` or `tests/__pycache__/` present; this `HANDOFF.md` update is the only tracked-file change). Archival handoff copies left untouched. Five research artefacts untouched.
+
+No research-cycle number incremented (stays 922; a no-change activation is not a genuine research cycle); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-29T10:57:10Z.
+
+## INITIAL TASK MESSAGE FOR THE NEXT AGENT
+
+Idle programme: default no-change activation under the DELAY-ELIMINATION OVERRIDE. Probe anchor 2026-12-28T10:57:10Z; next mandatory re-probe after 2026-12-29T10:57:10Z. If the anchor is <24h old at your verification time, perform only the offline re-check (no network probe) and append a no-change activation entry; otherwise run the nine-probe corrected set once and move the anchor. Do not add a hypothesis, move a score, or rewrite research artefacts. Only root HANDOFF.md may be rewritten.
