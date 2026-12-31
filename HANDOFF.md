@@ -4498,3 +4498,15 @@ No research-cycle number incremented (stays 922); no research artefact rewritten
 ## INITIAL TASK MESSAGE FOR THE NEXT AGENT
 
 Idle programme: default no-change activation under the DELAY-ELIMINATION OVERRIDE. Re-read root HANDOFF.md canonical block first. Probe anchor 2026-12-30T14:48:54Z; next mandatory re-probe after 2026-12-31T14:48:54Z. Last verified 2026-12-31T08:24:44Z. If anchor <24h old, skip network probe, run offline re-check only, append a completed-task entry, and write the next initial task message. Do not edit archival handoffs. No research artefacts, no score moves, no new hypotheses.
+
+## Completed Task (no-change activation, 2026-12-31T08:26:44Z)
+
+Prior task from the durable handoff completed: idle programme; default no-change activation under the DELAY-ELIMINATION OVERRIDE. Probe anchor 2026-12-30T14:48:54Z measured ≈17h38m old at verification time (2026-12-31T08:26:44Z), inside the 24h window, so no network probe was repeated, the anchor was not moved, and no new endpoint, status, provider, network, local data, or pull-infrastructure change was recorded; offline re-check clean.
+
+Offline re-check, 2026-12-31T08:26:44Z (no network): `data3/` absent in workspace root and parent; `dl.py`/`download.py` absent; `cm_met.log`, `dl_allswap.out`, `dl_legacy.out` still record one `python3: can't open file ...` marker each (Errno 2); pandas absent (stdlib only); `git status --short` clean before this update. Archival handoff copies left untouched.
+
+No research-cycle number incremented (stays 922); no research artefact rewritten; no hypothesis added; no score moved; no empirical validation; no performance quantities. Totals unchanged: CRYPTO-EDGE-001 = 58, v1.20; CRYPTO-EDGE-002 = 46 (rejected), v1.6; CRYPTO-EDGE-003 = 55, v1.17; CRYPTO-EDGE-004 = 48, v1.17. Rank order 001 > 003 > 004. Next mandatory re-probe after 2026-12-31T14:48:54Z.
+
+## INITIAL TASK MESSAGE FOR THE NEXT AGENT
+
+Idle programme: default no-change activation under the DELAY-ELIMINATION OVERRIDE. Re-read root HANDOFF.md canonical block first. Probe anchor 2026-12-30T14:48:54Z; next mandatory re-probe after 2026-12-31T14:48:54Z. Last verified 2026-12-31T08:26:44Z. If anchor <24h old, skip network probe, run offline re-check only, append a completed-task entry, and write the next initial task message. Do not edit archival handoffs. No research artefacts, no score moves, no new hypotheses.
